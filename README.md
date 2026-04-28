@@ -1,6 +1,6 @@
 ## NASA POWER Heat Stress Extreme Risk (Next Month)
 
-Portfolio-ready, Kaggle-style prediction task built from **NASA POWER** monthly meteorology.
+Kaggle-style prediction task built from **NASA POWER** monthly meteorology.
 
 ### What you’re predicting
 - **Task**: binary classification
